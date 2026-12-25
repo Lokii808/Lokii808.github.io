@@ -1,1 +1,1 @@
-alert(document.domain)
+alert(document.domain+"\n\n"+document.cookie)
